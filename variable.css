@@ -1,0 +1,29 @@
+:root {
+  /* color */
+  --primary-color: #6363d8;
+  --secondary-color: #f7f2f2;
+  --third-color: black;
+
+  --paragragh-color: var(--secondary-color);
+  --font-size-h3-color: blue;
+
+  --gap: 1rem;
+
+  /* borders */
+  --border-radius: 999rem;
+  --border: solid rgb(99, 99, 216) 0.1rem;
+  --padding: 0.5rem 1.5rem;
+
+  /* font-size */
+  --paragragh: 1.4rem;
+  --font-size-large: 3.2rem;
+  --font-size-h3: 2.4rem;
+
+  /* font-weight */
+  --font-weight-h3: bold;
+  --font-weight: 600;
+
+  --font-family-Metal: "Metal Mania";
+  --font-family-Poppins: "Poppins";
+  --font-family: "Sora";
+}

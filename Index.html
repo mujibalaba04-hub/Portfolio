@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="./variable.css" />
+    <link rel="stylesheet" href="./home.css" />
+    <script src="./menu.js" defer></script>
+  </head>
+  <body>
+    <!-- navigaion -->
+
+    <header class="center-content">
+      <div class="max-width">
+        <div class="nav-container">
+          <div class="logo">
+            <a href="#home">
+              <h1>MUJIB ALABA</h1>
+            </a>
+          </div>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-controls="primary-navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav id="primary-navigation">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li class="mobile-resume">
+                <a class="btn btn-secondary" href="">Resume</a>
+              </li>
+            </ul>
+          </nav>
+
+          <a href="" class="btn btn-secondary">
+            <div class="icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="1.6em"
+                height="1.6em"
+                viewBox="0 0 24 24"
+              >
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  fill="none"
+                  stroke="#6363d8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.877a2 2 0 0 0 1.94-1.515L22 17"
+                />
+              </svg>
+            </div>
+            Resume
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- hero-section -->
+    <main>
+      <section class="center-content hero-section" id="home">
+        <div class="max-width">
+          <div class="hero-container">
+            <div class="left">
+              <div class="icon-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="1.4em" height="1.4em" viewBox="0 0 24 24">
+	<path d="M0 0h24v24H0z" fill="none" />
+	<path fill="#6363d8" d="M12 14c2.206 0 4-1.794 4-4s-1.794-4-4-4s-4 1.794-4 4s1.794 4 4 4m0-6c1.103 0 2 .897 2 2s-.897 2-2 2s-2-.897-2-2s.897-2 2-2" />
+	<path fill="#6363d8" d="M11.42 21.814a1 1 0 0 0 1.16 0C12.884 21.599 20.029 16.44 20 10c0-4.411-3.589-8-8-8S4 5.589 4 9.995c-.029 6.445 7.116 11.604 7.42 11.819M12 4c3.309 0 6 2.691 6 6.005c.021 4.438-4.388 8.423-6 9.73c-1.611-1.308-6.021-5.294-6-9.735c0-3.309 2.691-6 6-6" />
+</svg>
+
+                <h5>Nigeria</h5>
+              </div>
+              
+              <h1>Mujib Alaba Mutiu</h1>
+              <h3>Full-Stack Software Engineer</h3>
+              <p class="paragraph">I build things for the web, from the interface to the <span>backend.</span></p>
+
+                <p class="main-para">I'm a Full-Stack Software Engineer who enjoys building web applications and understanding how all the pieces work together, from the interfaces people interact with to the systems running behind them.</p>
+
+                <div class="left-btn">
+                  <a class="btn btn-primary" href="#projects">Explore my work</a>
+                  <a class="btn btn-secondary" href="#contact">Let's connect</a>
+                </div>
+            </div>
+
+            <div class="right">
+              <img src="./Asset/WhatsApp Image 2026-12-08 at 04.44.29.jpeg" alt="">
+            </div>
+          
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="max-width about-container">
+          <div class="about-heading">
+            <p class="section-label">About</p>
+            <h2 id="about-title">A little about how I work</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              I'm a Full-Stack Software Engineer who enjoys building web
+              applications and understanding what happens behind the scenes.
+            </p>
+            <p>
+              My work spans frontend and backend development, from creating
+              interfaces people can use to building APIs, managing data, and
+              connecting the different parts of an application.
+            </p>
+            <p>
+              I enjoy turning ideas into working products, solving problems
+              along the way, and finding clear, practical ways to build things.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="max-width">
+          <div class="section-intro">
+            <p class="section-label">Featured Projects</p>
+            <h2 id="projects-title">A few things I've designed and built</h2>
+            <p class="section-description">
+              I enjoy working across the stack, from shaping a clear interface
+              to connecting it with the services and data behind it.
+            </p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-visual project-visual-app" aria-hidden="true">
+                <div class="mock-window">
+                  <span></span><span></span><span></span>
+                  <div class="mock-content">
+                    <i></i><i></i><i></i>
+                  </div>
+                </div>
+              </div>
+              <div class="project-details">
+                <p class="card-eyebrow">Full-stack development</p>
+                <h3>Web applications</h3>
+                <p>
+                  Bringing interfaces, application logic, and data together
+                  into one cohesive experience.
+                </p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual project-visual-interface" aria-hidden="true">
+                <div class="mock-interface">
+                  <i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              
+              <div class="project-details">
+                <p class="card-eyebrow">Frontend development</p>
+                <h3>Responsive interfaces</h3>
+                <p>
+                  Building thoughtful layouts that keep content clear and
+                  interactions easy to follow across screen sizes.
+                </p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual project-visual-data" aria-hidden="true">
+                <div class="mock-data">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="project-details">
+                <p class="card-eyebrow">Backend development</p>
+                <h3>APIs &amp; data</h3>
+                <p>
+                  Connecting application features with backend services and
+                  the data they rely on.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="max-width">
+          <div class="section-intro">
+            <p class="section-label">Technical skills</p>
+            <h2 id="skills-title">What I work with</h2>
+            <p class="section-description">
+              The areas I focus on when building complete web applications.
+            </p>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card">
+              <h3>Frontend</h3>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Backend</h3>
+              <ul>
+                <li>Python</li>
+                <li>Django</li>
+                <li>API development</li>
+                <li>Data management</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>How I work</h3>
+              <ul>
+                <li>Problem solving</li>
+                <li>End-to-end thinking</li>
+                <li>Clear collaboration</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-section experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="max-width">
+          <div class="section-intro">
+            <p class="section-label">Experience</p>
+            <h2 id="experience-title">Building across the stack</h2>
+            <p class="section-description">
+              My work brings together the interfaces people use and the systems
+              that make them work.
+            </p>
+          </div>
+          <article class="experience-card">
+            <span class="experience-marker" aria-hidden="true"></span>
+            <div>
+              <p class="card-eyebrow">Software engineering</p>
+              <h3>Full-Stack Software Engineer</h3>
+              <p>
+                Developing web applications from the user-facing interface
+                through backend services and data.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Have something in mind? Let's talk.</h2>
+          <p>
+            If you have a project or idea in mind, I'd be glad to hear about it.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <a class="footer-logo" href="#home">MUJIB ALABA</a>
+        <p>© 2026 Mujib Alaba Mutiu All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
