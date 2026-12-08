@@ -37,10 +37,23 @@
 .section-label {
   margin-bottom: 1rem;
   color: var(--primary-color);
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   font-weight: var(--font-weight-h3);
   letter-spacing: 0.25em;
   text-transform: uppercase;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--border-radius);
+  width: fit-content;
+}
+.contact{
+display: flex;
+justify-content: center;
+}
+
+.contact-talk{
+font-size: 1rem;
 }
 
 .about-heading h2 {
@@ -377,6 +390,12 @@ border-radius: var(--border-radius);
   margin: 0 auto;
 }
 
+.contact-card h2.contact-talk {
+  max-width: none;
+  font-size: 2.8rem;
+  white-space: nowrap;
+}
+
 .contact-card > p:last-child {
   max-width: 55ch;
   margin: 1.25rem auto 0;
@@ -466,6 +485,9 @@ border-radius: var(--border-radius);
 }
 
 
+#contact-title{
+font-size: 2rem;
+}
 @keyframes slideRightAnimation {
   0% { transform: translateX(100px); opacity: 0; }
   100% { transform: translateX(0); opacity: 1; }
@@ -560,6 +582,11 @@ border-radius: var(--border-radius);
 
   .experience-card {
     padding: 1.5rem 1rem;
+  }
+
+  .contact-card h2.contact-talk {
+    font-size: clamp(1.2rem, 5vw, 1.6rem);
+    white-space: normal;
   }
 }
 
