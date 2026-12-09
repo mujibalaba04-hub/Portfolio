@@ -540,19 +540,6 @@ font-size: 2rem;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  @keyframes bounceAnimation {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-30px); }
-}
-
-.right img {
-  animation-name: bounceAnimation;
-  animation-duration: 3s;
-  animation-timing-function: ease;
-  animation-iteration-count: infinite;
-  animation-direction: normal;
-  animation-fill-mode: both;
-}
 }
 
 @media (max-width: 520px) {
