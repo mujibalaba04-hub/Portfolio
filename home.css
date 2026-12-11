@@ -113,7 +113,6 @@ font-size: 1rem;
   line-height: 1.75;
 }
 
-.project-grid,
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -125,28 +124,12 @@ font-size: 1rem;
   list-style: none;
 }
 
-.project-card,
 .skill-card,
 .experience-card {
   overflow: hidden;
   border: 1px solid rgba(247, 242, 242, 0.14);
   border-radius: 1.25rem;
   background-color: rgba(247, 242, 242, 0.04);
-}
-
-.project-card {
-  transition:
-    transform 180ms ease,
-    border-color 180ms ease;
-}
-
-.paragraph span{
-font-weight: var(--font-weight);
-}
-
-.project-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--primary-color);
 }
 
 .skill-card,
@@ -164,13 +147,6 @@ font-weight: var(--font-weight);
   box-shadow: 0 0.8rem 2rem rgba(0, 0, 0, 0.22);
 }
 
-.project-visual {
-  display: grid;
-  min-height: 190px;
-  aspect-ratio: 1.65;
-  place-items: center;
-  overflow: hidden;
-}
 
 .project-visual-app {
   background: linear-gradient(135deg, #26264f, #17171d 72%);
