@@ -33,7 +33,6 @@ html {
   color: var(--primary-color);
   font-weight: var(--font-weight-h3);
   width: fit-content;
-
 }
 
 /* btn-styling*/
@@ -45,7 +44,6 @@ html {
 .btn-primary:hover {
   background-color: #333360;
   color: var(--secondary-color);
-
 }
 
 .btn-secondary {
@@ -56,7 +54,7 @@ html {
 .btn-secondary:hover {
   background-color: var(--primary-color);
   color: var(--secondary-color);
-    border-bottom: solid 1px var(--secondary-color);
+  border-bottom: solid 1px var(--secondary-color);
 }
 .btn-secondary:hover svg path {
   stroke: var(--secondary-color);
@@ -225,10 +223,10 @@ nav ul li:not(.mobile-resume):hover {
   padding: 1.5rem;
 }
 
-.wrapper-card{
-display: grid;
-grid-template-columns: repeat(3, 1fr);
-gap: 2rem;
+.wrapper-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
 }
 
 @media (max-width: 900px) {
@@ -303,5 +301,10 @@ gap: 2rem;
   .mobile-resume .btn {
     justify-content: flex-start;
     margin: 0;
+  }
+
+  .wrapper-card {
+    display: grid;
+    grid-template-columns: 1fr;
   }
 }
